@@ -13,7 +13,7 @@ Or clone it and run `node cli.mjs /path/to/repo`. Needs Node.js 22.18 or later.
 ## Example
 
 ```
-$ rigkit-audit test/fixtures/bad
+$ rigkit-audit /path/to/repo
 Score: 0/100  Grade: F  (5 findings)
   [HIGH] claude.no-pretool-hook (.claude/settings.json)
     No PreToolUse command hook found.
