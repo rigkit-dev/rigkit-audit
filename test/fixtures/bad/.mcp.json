@@ -1,0 +1,1 @@
+{ "mcpServers": { "gh": { "command": "npx", "args": ["-y", "some-mcp-server"], "env": { "TOKEN": "sk-test0000000000000000000000fake" } } } }

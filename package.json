@@ -1,0 +1,34 @@
+{
+  "name": "rigkit-audit",
+  "version": "1.0.0",
+  "description": "Local configuration audit for Claude Code and MCP repositories",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "bin": {
+    "rigkit-audit": "./cli.mjs"
+  },
+  "files": [
+    "cli.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/"
+  },
+  "keywords": [
+    "claude-code",
+    "mcp",
+    "security",
+    "audit",
+    "hooks",
+    "ai-agents"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rigkit-dev/rigkit-audit.git"
+  },
+  "homepage": "https://github.com/rigkit-dev/rigkit-audit"
+}
