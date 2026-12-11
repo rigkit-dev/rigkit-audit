@@ -1,6 +1,6 @@
 # rigkit-audit
 
-Your Claude Code settings say `Read(./.env)` is denied. Then the agent runs `cat .env` through Bash and reads it anyway.
+Your Claude Code settings say `Read(./.env)` is denied. Current Claude Code applies that rule to `cat .env` too, but then the agent runs `python -c "print(open('.env').read())"` through Bash, and the deny rule never sees a file name it recognizes.
 
 `rigkit-audit` is a small MIT CLI that scans a repo's Claude Code and MCP config for gaps like that one. One file, zero dependencies, no network calls. It runs in about a second.
 
