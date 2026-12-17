@@ -53,7 +53,7 @@ This is a static check. It tells you a hook is configured, not that the hook act
 
 ## Want the hooks too?
 
-The audit only reports gaps. The paid [RigKit Agent Guardrails Kit](https://rigkit.gumroad.com/l/agent-guardrails-kit) adds the enforcement side: PreToolUse policy hooks for Claude Code and Codex, a runaway-loop circuit breaker, an MCP handler wrapper and JSONL audit logs. TypeScript, zero runtime deps, 43 unit tests. Its shell rules are heuristics, so keep your client permissions and sandbox on.
+The audit only reports gaps. The paid [RigKit Agent Guardrails Kit](https://rigkit.gumroad.com/l/agent-guardrails-kit) adds the enforcement side: PreToolUse policy hooks for Claude Code and Codex, a runaway-loop circuit breaker, an MCP handler wrapper and JSONL audit logs. TypeScript, zero runtime deps, 47 unit tests. Its shell rules are heuristics, so keep your client permissions and sandbox on.
 
 Building your own MCP server? See the [RigKit MCP Server Kit](https://rigkit.gumroad.com/l/mcp-server-kit).
 
